@@ -10,6 +10,10 @@
 #
 # The homepage shows the most recent few; /news/ shows everything.
 
+- date: 2026-11-06
+  text: "New preprint *Cutpurse: Decomposing Explanation-Guided Model Extraction on Tabular Data* is available on **arXiv**."
+  link: https://arxiv.org/abs/2611.09375
+
 - date: 2026-04-01
   text: "TA for **Introduction to Cryptography** at the University of Tübingen (summer semester)."
 
